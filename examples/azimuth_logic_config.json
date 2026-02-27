@@ -1,0 +1,26 @@
+{
+  "presets": {
+    "A": {
+      "count": 4,
+      "offsets": [-42, -12, 12, 44],
+      "bandwidth": 30
+    },
+    "B": {
+      "count": 3,
+      "offsets": [-60, 0, 60],
+      "bandwidth": 60
+    },
+    "C": {
+      "count": 2,
+      "offsets": [-30, 30],
+      "bandwidth": 60
+    },
+    "D": {
+      "count": 1,
+      "offsets": [0],
+      "bandwidth": 120
+    }
+  },
+  "custom_formulas": {},
+  "mode": "preset"
+}

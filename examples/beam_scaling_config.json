@@ -1,0 +1,28 @@
+{
+    "beam_scaling_ranges": [
+        {
+            "min_distance_km": 0.0,
+            "max_distance_km": 1.0,
+            "beamwidth_percentage": 100,
+            "distance_percentage": 100
+        },
+        {
+            "min_distance_km": 1.0,
+            "max_distance_km": 2.0,
+            "beamwidth_percentage": 85,
+            "distance_percentage": 100
+        },
+        {
+            "min_distance_km": 2.0,
+            "max_distance_km": 3.0,
+            "beamwidth_percentage": 70,
+            "distance_percentage": 100
+        },
+        {
+            "min_distance_km": 3.0,
+            "max_distance_km": 999.0,
+            "beamwidth_percentage": 50,
+            "distance_percentage": 100
+        }
+    ]
+}
